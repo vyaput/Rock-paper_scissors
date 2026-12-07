@@ -62,7 +62,7 @@ def main():
         pilihan_komputer = random.choice(["batu", "gunting", "kertas"])
 
         if pilihan_user == pilihan_komputer:
-            status = "Hasilnya Seri!"
+            status = "Kamu Seri!"
         elif (pilihan_user == "batu" and pilihan_komputer == "gunting") or \
              (pilihan_user == "gunting" and pilihan_komputer == "kertas") or \
              (pilihan_user == "kertas" and pilihan_komputer == "batu"):
